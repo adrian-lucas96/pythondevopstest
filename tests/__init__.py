@@ -1,0 +1,1 @@
+# Archivo de configuración para pytest
